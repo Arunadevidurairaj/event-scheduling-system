@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+<h3>Allocate Resource</h3>
+
+<form method="post">
+
+    <label>Select Event</label>
+    <select name="event">
+        {% for e in events %}
+        <option value="{{ e[0] }}">{{ e[1] }}</option>
+        {% endfor %}
+    </select>
+
+    <label>Select Resource</label>
+    <select name="resource">
+        {% for r in resources %}
+        <option value="{{ r[0] }}">{{ r[1] }}</option>
+        {% endfor %}
+    </select>
+
+    <button>Allocate</button>
+
+</form>
+</div>
+
+{% endblock %}

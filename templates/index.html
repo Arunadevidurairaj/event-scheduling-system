@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>Events</h3>
+<ul>
+{% for e in events %}
+<li>{{ e[1] }} ({{ e[2] }} to {{ e[3] }})</li>
+{% endfor %}
+</ul>
+
+<h3>Resources</h3>
+<ul>
+{% for r in resources %}
+<li>{{ r[1] }} - {{ r[2] }}</li>
+{% endfor %}
+</ul>
+
+{% endblock %}

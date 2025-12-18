@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h3>Add Event</h3>
+
+    <form method="post">
+        <label>Title</label>
+        <input name="title" required>
+
+        <label>Start Time</label>
+        <input type="datetime-local" name="start" required>
+
+        <label>End Time</label>
+        <input type="datetime-local" name="end" required>
+
+        <label>Description</label>
+        <input name="desc">
+
+        <button>Add Event</button>
+    </form>
+</div>
+
+{% endblock %}
